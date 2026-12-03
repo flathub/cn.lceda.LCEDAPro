@@ -49,9 +49,9 @@ modules:
       - type: extra-data
         filename: lceda-pro.zip
         only-arches: [x86_64]
-        url: https://image.lceda.cn/files/lceda-pro-linux-x64-3.2.116.zip
-        sha256: 922548e5ef647e4fc30eeec18d737da6f46e4d5c64c0b0d999e358e897adf692
-        size: 357082705
+        url: https://image.lceda.cn/files/lceda-pro-linux-x64-4.1.123.zip
+        sha256: 8528e56cec0ad2462c1d09811237a5722de74d47b3a96f1a5f0410367f57eabe
+        size: 327396565
         x-checker-data:
           type: html
           url: https://lceda.cn/page/download
