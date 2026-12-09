@@ -18,11 +18,11 @@ modules:
   - name: lceda-pro
     buildsystem: simple
     build-commands:
-      - install -D -m 755 -t /app/bin/ lceda-pro.sh
-      - install -D -m 755 -t /app/bin/ apply_extra
-      - install -D -m 644 -t /app/share/icons/hicolor/512x512/apps/ cn.lceda.LCEDAPro.png
-      - install -D -m 644 -t /app/share/applications/ cn.lceda.LCEDAPro.desktop
-      - install -D -m 644 -t /app/share/metainfo/ cn.lceda.LCEDAPro.metainfo.xml
+      - install -Dm755 lceda-pro.sh -t /app/bin/
+      - install -Dm755 apply_extra -t /app/bin/
+      - install -Dm644 ${FLATPAK_ID}.png -t /app/share/icons/hicolor/512x512/apps/
+      - install -Dm644 ${FLATPAK_ID}.desktop -t /app/share/applications/
+      - install -Dm644 ${FLATPAK_ID}.metainfo.xml -t /app/share/metainfo/
     sources:
       - type: script
         commands:
@@ -49,9 +49,9 @@ modules:
       - type: extra-data
         filename: lceda-pro.zip
         only-arches: [x86_64]
-        url: https://image.lceda.cn/files/lceda-pro-linux-x64-4.1.71.zip
-        sha256: 37f9d8696dbd7133ef7373ae9c107de37241e38e16950fce9070763b689fa409
-        size: 364023486
+        url: https://image.lceda.cn/files/lceda-pro-linux-x64-4.1.126.zip
+        sha256: 0ccfe1ba4f23b4dd8359ab51506cb1b51953660075cdb5ec8d5f2ebf582412b5
+        size: 327371924
         x-checker-data:
           type: html
           url: https://lceda.cn/page/download
