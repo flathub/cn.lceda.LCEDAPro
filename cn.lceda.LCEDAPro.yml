@@ -57,3 +57,15 @@ modules:
           url: https://lceda.cn/page/download
           version-pattern: lceda-pro-linux-x64-([0-9.]+).zip
           url-template: https://image.lceda.cn/files/lceda-pro-linux-x64-${version}.zip
+
+      - type: extra-data
+        filename: lceda-pro.zip
+        only-arches: [aarch64]
+        url: https://image.lceda.cn/files/lceda-pro-linux-arm64-4.1.140.zip
+        sha256: 425c0e46f9d5e8a4bd6e773ca5f346e7cd3bcce4cd94e7cc852683ef15f2f133
+        size: 335049111
+        x-checker-data:
+          type: html
+          url: https://lceda.cn/page/download
+          version-pattern: lceda-pro-linux-arm64-([0-9.]+).zip
+          url-template: https://image.lceda.cn/files/lceda-pro-linux-arm64-${version}.zip
